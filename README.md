@@ -138,6 +138,9 @@ This repository is a comprehensive directory of notable **SaaS platforms** and *
 - **[Mimir](https://github.com/currentbits/mimir)** [![GitHub stars](https://img.shields.io/github/stars/currentbits/mimir?style=social&color=white)](https://github.com/currentbits/mimir/stargazers) 🧠  
   Open-source (AGPL-3.0) desktop app and self-hostable server that runs personal assistants on your own Claude, ChatGPT or Grok subscription, reachable from Telegram, Slack, Discord and Signal, with shared memory, email and calendar tools, scheduled routines and approval before actions.
 
+- **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** [![GitHub stars](https://img.shields.io/github/stars/healthvietnam/healthvietnam.com?style=social&color=white)](https://github.com/healthvietnam/healthvietnam.com/stargazers) 🩺  
+  Open-source (CC-BY-4.0) clinical & Southeast Asia health skill pack (5 `SKILL.md` skills) and zero-auth Remote MCP server (`https://healthvietnam.com/mcp`, 12 read-only tools) equipping AI assistants with 60 clinical calculators (60/60 via MCP), 52 health quizzes, 134,700+ Vietnam BHYT facilities, and a 15-language directory (educational reference only, Zero-PHI).
+
 ---
 
 ## 🤝 How to Contribute
